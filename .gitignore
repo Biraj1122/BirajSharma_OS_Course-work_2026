@@ -32,3 +32,8 @@ Thumbs.db
 # Python cache
 __pycache__/
 *.pyc
+
+# Lab 1 compiled executables
+/Lab_1/hello
+/Lab_1/hello_auto
+/Lab_1/hello_missing

@@ -1,0 +1,32 @@
+
+hello.o:     file format elf64-x86-64
+
+
+Disassembly of section .text:
+
+0000000000000000 <main>:
+   0:	f3 0f 1e fa          	endbr64
+   4:	55                   	push   %rbp
+   5:	48 89 e5             	mov    %rsp,%rbp
+   8:	48 8d 05 00 00 00 00 	lea    0x0(%rip),%rax        # f <main+0xf>
+			b: R_X86_64_PC32	.rodata-0x4
+   f:	48 89 c7             	mov    %rax,%rdi
+  12:	e8 00 00 00 00       	call   17 <main+0x17>
+			13: R_X86_64_PLT32	puts-0x4
+  17:	48 8d 15 00 00 00 00 	lea    0x0(%rip),%rdx        # 1e <main+0x1e>
+			1a: R_X86_64_PC32	.rodata+0xc
+  1e:	48 8d 05 00 00 00 00 	lea    0x0(%rip),%rax        # 25 <main+0x25>
+			21: R_X86_64_PC32	.rodata+0x36
+  25:	48 89 d6             	mov    %rdx,%rsi
+  28:	48 89 c7             	mov    %rax,%rdi
+  2b:	b8 00 00 00 00       	mov    $0x0,%eax
+  30:	e8 00 00 00 00       	call   35 <main+0x35>
+			31: R_X86_64_PLT32	printf-0x4
+  35:	48 8d 05 00 00 00 00 	lea    0x0(%rip),%rax        # 3c <main+0x3c>
+			38: R_X86_64_PC32	.rodata+0x42
+  3c:	48 89 c7             	mov    %rax,%rdi
+  3f:	e8 00 00 00 00       	call   44 <main+0x44>
+			40: R_X86_64_PLT32	puts-0x4
+  44:	b8 00 00 00 00       	mov    $0x0,%eax
+  49:	5d                   	pop    %rbp
+  4a:	c3                   	ret
