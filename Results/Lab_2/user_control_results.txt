@@ -1,0 +1,28 @@
+Input: 1
+Process ID (PID): 26131
+Do you want to continue? (1 for Yes, 0 for No): Continuing for 5 seconds...
+Process completed successfully.
+
+real	0m5.002s
+user	0m0.002s
+sys	0m0.000s
+Exit code: 0
+----------------------------
+Input: 0
+Process ID (PID): 26137
+Do you want to continue? (1 for Yes, 0 for No): Exiting...
+
+real	0m0.002s
+user	0m0.001s
+sys	0m0.001s
+Exit code: 1
+----------------------------
+Input: 5
+Process ID (PID): 26138
+Do you want to continue? (1 for Yes, 0 for No): Invalid input. Enter 1 or 0.
+
+real	0m0.002s
+user	0m0.001s
+sys	0m0.001s
+Exit code: 1
+----------------------------
