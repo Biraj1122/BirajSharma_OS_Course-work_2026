@@ -1,0 +1,15 @@
+Before fork()
+Original PID: 5747
+Initial value of x: 10
+Virtual address of x: 0x7fff7803ad50
+
+CHILD PROCESS
+Child PID: 5749
+Value before modification: 10
+Value after modification: 20
+Virtual address of x: 0x7fff7803ad50
+
+PARENT PROCESS
+Parent PID: 5747
+Value after child execution: 10
+Virtual address of x: 0x7fff7803ad50

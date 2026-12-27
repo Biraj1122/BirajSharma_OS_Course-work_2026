@@ -1,0 +1,11 @@
+Original process PID: 5004
+
+I am the child
+Child PID: 5006
+Parent PID: 5004
+fork() return value: 0
+
+I am the parent
+Parent PID: 5004
+Child PID: 5006
+fork() return value: 5006

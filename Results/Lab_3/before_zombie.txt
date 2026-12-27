@@ -1,0 +1,3 @@
+    PID    PPID STAT COMMAND
+   6602    3941 S    zombie_process
+   6604    6602 S    zombie_process
