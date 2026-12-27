@@ -1,0 +1,7 @@
+Total trials: 10
+Expected counter: 200000
+Minimum counter: 100000
+Maximum counter: 200000
+Average counter: 162307
+Incorrect trials: 7
+Average shortfall: 18.85%

@@ -1,0 +1,5 @@
+    PID    SPID STAT COMMAND
+  10502   10502 Sl   thread_creation
+  10502   10504 Sl   thread_creation
+  10502   10505 Sl   thread_creation
+  10502   10506 Sl   thread_creation

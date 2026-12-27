@@ -1,0 +1,25 @@
+Input: 12
+Enter an integer: Worker thread ID: 131636857403072
+Received argument: 12
+Square calculated: 144
+Main thread received: 144
+Exit code: 0
+----------------------------
+Input: -8
+Enter an integer: Worker thread ID: 127030871979712
+Received argument: -8
+Square calculated: 64
+Main thread received: 64
+Exit code: 0
+----------------------------
+Input: 0
+Enter an integer: Worker thread ID: 123530123409088
+Received argument: 0
+Square calculated: 0
+Main thread received: 0
+Exit code: 0
+----------------------------
+Input: abc
+Enter an integer: Invalid input.
+Exit code: 1
+----------------------------

@@ -1,0 +1,12 @@
+Main process PID: 10928
+Creating three threads...
+
+Thread 2 | ID: 125132225898176 | Rendering main sequence
+Thread 3 | ID: 125132217505472 | Rendering closing sequence
+Thread 1 | ID: 125132234290880 | Rendering opening sequence
+Thread 1 completed.
+Thread 3 completed.
+Thread 2 completed.
+
+All threads joined successfully.
+Main thread terminating.
