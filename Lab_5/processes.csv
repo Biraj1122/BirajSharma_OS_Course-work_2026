@@ -1,0 +1,5 @@
+Process,Activity,Arrival_Time,Burst_Time,Priority
+P1,MRI Image Processing,0,8,Medium
+P2,Patient Record Retrieval,1,4,Medium
+P3,Heartbeat Monitoring,2,2,Critical
+P4,Inventory Update,3,1,Low
