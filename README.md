@@ -4,7 +4,7 @@
 
 - Module Code: ST5003CMD
 - Author: Biraj Sharma Chapagain
-- Academic Intake: September 2026
+- Academic Intake: March 2026
 - Institution: Softwarica College of IT & E-Commerce
 - Affiliated University: Coventry University
 
