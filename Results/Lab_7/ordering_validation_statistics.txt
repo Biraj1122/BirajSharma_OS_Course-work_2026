@@ -1,0 +1,8 @@
+Total trials: 5
+Completed: 5
+Timeouts: 0
+Errors: 0
+Minimum execution time: 4082 ms
+Maximum execution time: 16442 ms
+Average execution time: 7889.80 ms
+Completion rate: 100.00%

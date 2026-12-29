@@ -1,0 +1,9 @@
+Available: (5, 4, 5)
+Need matrix     R1  R2  R3
+P1               7   4   3
+P2               1   2   2
+P3               6   0   0
+Safe sequence: P2 -> P1 -> P3
+Safe sequence: P2 -> P3 -> P1
+Safe sequences found: 2
+System state: SAFE

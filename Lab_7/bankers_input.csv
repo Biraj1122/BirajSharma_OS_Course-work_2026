@@ -1,0 +1,4 @@
+Process,Alloc_R1,Alloc_R2,Alloc_R3,Max_R1,Max_R2,Max_R3
+P1,0,1,0,7,5,3
+P2,2,0,0,3,2,2
+P3,3,0,2,9,0,2

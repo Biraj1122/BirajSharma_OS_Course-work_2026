@@ -1,0 +1,4 @@
+    PID    SPID STAT WCHAN                     COMMAND
+  10915   10915 Sl   futex_do_wait             deadlock
+  10915   10917 Sl   futex_do_wait             deadlock
+  10915   10918 Sl   futex_do_wait             deadlock

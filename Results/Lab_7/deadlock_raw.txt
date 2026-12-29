@@ -1,0 +1,189 @@
+2026-12-29T19:12:45+00:00
+7.0.0-48-generic
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Processors: 3
+Timeout: 10 seconds
+Trial: 1
+Method: deadlock
+Arm A holds the welder.
+Arm B holds the brush.
+Arm B requests the welder.
+Arm A requests the brush.
+Exit code: 124
+Status: Timeout
+----------------------------
+Trial: 1
+Method: resource_ordering
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm B ready to begin.
+Arm A ready to begin.
+Arm A requests the welder.
+Arm A acquired the welder.
+Arm B requests the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+Arm B acquired the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Exit code: 124
+Status: Timeout
+----------------------------
+Trial: 2
+Method: deadlock
+Arm B holds the brush.
+Arm A holds the welder.
+Arm A requests the brush.
+Arm B requests the welder.
+Exit code: 124
+Status: Timeout
+----------------------------
+Trial: 2
+Method: resource_ordering
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm A ready to begin.
+Arm B ready to begin.
+Arm B requests the welder.
+Arm B acquired the welder.
+Arm A requests the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+Arm A acquired the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Exit code: 0
+Status: Completed
+----------------------------
+Trial: 3
+Method: deadlock
+Arm A holds the welder.
+Arm B holds the brush.
+Arm B requests the welder.
+Arm A requests the brush.
+Exit code: 124
+Status: Timeout
+----------------------------
+Trial: 3
+Method: resource_ordering
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm B ready to begin.
+Arm A ready to begin.
+Arm A requests the welder.
+Arm A acquired the welder.
+Arm B requests the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+Arm B acquired the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Exit code: 0
+Status: Completed
+----------------------------
+Trial: 4
+Method: deadlock
+Arm A holds the welder.
+Arm B holds the brush.
+Arm B requests the welder.
+Arm A requests the brush.
+Exit code: 124
+Status: Timeout
+----------------------------
+Trial: 4
+Method: resource_ordering
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm A ready to begin.
+Arm B ready to begin.
+Arm B requests the welder.
+Arm B acquired the welder.
+Arm A requests the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm A acquired the welder.
+Arm B completed successfully.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Exit code: 0
+Status: Completed
+----------------------------
+Trial: 5
+Method: deadlock
+Arm A holds the welder.
+Arm B holds the brush.
+Arm B requests the welder.
+Arm A requests the brush.
+Exit code: 124
+Status: Timeout
+----------------------------
+Trial: 5
+Method: resource_ordering
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm A ready to begin.
+Arm B ready to begin.
+Arm B requests the welder.
+Arm B acquired the welder.
+Arm A requests the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+Arm A acquired the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Exit code: 0
+Status: Completed
+----------------------------

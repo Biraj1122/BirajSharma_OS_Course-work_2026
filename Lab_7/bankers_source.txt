@@ -1,0 +1,22 @@
+Banker's Algorithm Resource Allocation Example
+
+Institution: Indira Gandhi National Open University
+Course Code: MCS-022
+Academic Session: 2025-2026
+Assignment: BCA(VI)/022/Assignment/2025-26
+Question: 2(a)
+Page: 3
+
+Total resources:
+R1 = 10
+R2 = 5
+R3 = 7
+
+Source:
+https://www.ignou.ac.in/viewFile/SOCIS/assignments/MCS-022-BCAOL-2025-26.pdf
+
+The allocation and maximum demand values were obtained
+from the published university assignment.
+
+The available resources, remaining resource requirements
+and safe sequences were calculated independently.

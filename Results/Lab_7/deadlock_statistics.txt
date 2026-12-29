@@ -1,0 +1,16 @@
+Method: resource_ordering
+Total trials: 5
+Completed: 4
+Timeouts: 1
+Errors: 0
+Completion rate: 80.00%
+Timeout rate: 20.00%
+---------------------------
+Method: deadlock
+Total trials: 5
+Completed: 0
+Timeouts: 5
+Errors: 0
+Completion rate: 0.00%
+Timeout rate: 100.00%
+---------------------------

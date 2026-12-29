@@ -1,0 +1,4 @@
+Arm A holds the welder.
+Arm B holds the brush.
+Arm B requests the welder.
+Arm A requests the brush.

@@ -1,0 +1,24 @@
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm B ready to begin.
+Arm A ready to begin.
+Arm A requests the welder.
+Arm A acquired the welder.
+Arm B requests the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+Arm B acquired the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.

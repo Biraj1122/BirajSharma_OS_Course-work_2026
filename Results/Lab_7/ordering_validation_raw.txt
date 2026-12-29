@@ -1,0 +1,148 @@
+2026-12-29T19:21:19+00:00
+Timeout threshold: 30 seconds
+Method: Resource ordering
+Trial: 1
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm A ready to begin.
+Arm B ready to begin.
+Arm B requests the welder.
+Arm B acquired the welder.
+Arm A requests the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+Arm A acquired the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Elapsed time: 4082 ms
+Exit code: 0
+Status: Completed
+--------------------------
+Trial: 2
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm A ready to begin.
+Arm B ready to begin.
+Arm B requests the welder.
+Arm B acquired the welder.
+Arm A requests the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+Arm A acquired the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Elapsed time: 5009 ms
+Exit code: 0
+Status: Completed
+--------------------------
+Trial: 3
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm B ready to begin.
+Arm A ready to begin.
+Arm B requests the welder.
+Arm B acquired the welder.
+Arm A requests the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+Arm A acquired the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Elapsed time: 7251 ms
+Exit code: 0
+Status: Completed
+--------------------------
+Trial: 4
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm A ready to begin.
+Arm B ready to begin.
+Arm B requests the welder.
+Arm B acquired the welder.
+Arm A requests the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+Arm A acquired the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Elapsed time: 6665 ms
+Exit code: 0
+Status: Completed
+--------------------------
+Trial: 5
+Resource Ordering Simulation
+Lock order: Welder -> Brush
+
+Arm B ready to begin.
+Arm A ready to begin.
+Arm A requests the welder.
+Arm A acquired the welder.
+Arm B requests the welder.
+Arm A requests the brush.
+Arm A acquired the brush.
+Arm A is working with both tools.
+Arm A releasing the brush.
+Arm A releasing the welder.
+Arm A completed successfully.
+Arm B acquired the welder.
+Arm B requests the brush.
+Arm B acquired the brush.
+Arm B is working with both tools.
+Arm B releasing the brush.
+Arm B releasing the welder.
+Arm B completed successfully.
+
+Both robotic arms completed.
+Deadlock prevented successfully.
+Elapsed time: 16442 ms
+Exit code: 0
+Status: Completed
+--------------------------
