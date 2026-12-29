@@ -1,0 +1,28 @@
+Parking Lot Simulation
+Available spaces: 3
+Total cars: 5
+
+Car 1 arrived.
+Car 1 parked. Occupancy: 1/3
+Car 2 arrived.
+Car 2 parked. Occupancy: 2/3
+Car 3 arrived.
+Car 3 parked. Occupancy: 3/3
+Car 4 arrived.
+Car 4 waiting: parking full.
+Car 5 arrived.
+Car 5 waiting: parking full.
+Car 3 departed. Occupancy: 2/3
+Car 4 parked. Occupancy: 3/3
+Car 1 departed. Occupancy: 2/3
+Car 2 departed. Occupancy: 1/3
+Car 5 parked. Occupancy: 2/3
+Car 4 departed. Occupancy: 1/3
+Car 5 departed. Occupancy: 0/3
+
+Simulation Summary
+Maximum occupancy: 3
+Cars required to wait: 2
+Cars completed: 5
+Final occupancy: 0
+Validation: PASS

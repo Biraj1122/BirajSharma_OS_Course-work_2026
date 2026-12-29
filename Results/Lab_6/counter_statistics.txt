@@ -1,0 +1,22 @@
+Method: mutex
+Total trials: 10
+Expected counter: 2000000
+Minimum counter: 2000000
+Maximum counter: 2000000
+Average counter: 2000000.00
+Correct trials: 10
+Incorrect trials: 0
+Average shortfall: 0.00%
+Accuracy rate: 100.00%
+---------------------------
+Method: unlocked
+Total trials: 10
+Expected counter: 2000000
+Minimum counter: 1043523
+Maximum counter: 1889303
+Average counter: 1226602.20
+Correct trials: 0
+Incorrect trials: 10
+Average shortfall: 38.67%
+Accuracy rate: 0.00%
+---------------------------

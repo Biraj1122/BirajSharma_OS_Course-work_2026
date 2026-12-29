@@ -1,0 +1,124 @@
+2026-12-29T18:35:40+00:00
+7.0.0-48-generic
+gcc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Processors: 3
+Trial 1 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1077232
+Difference: 922768
+-------------------------
+Trial 1 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 2 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1148828
+Difference: 851172
+-------------------------
+Trial 2 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 3 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1365914
+Difference: 634086
+-------------------------
+Trial 3 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 4 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1101379
+Difference: 898621
+-------------------------
+Trial 4 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 5 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1043523
+Difference: 956477
+-------------------------
+Trial 5 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 6 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1133689
+Difference: 866311
+-------------------------
+Trial 6 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 7 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1889303
+Difference: 110697
+-------------------------
+Trial 7 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 8 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1350535
+Difference: 649465
+-------------------------
+Trial 8 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 9 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1069636
+Difference: 930364
+-------------------------
+Trial 9 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
+Trial 10 - unlocked
+Method: Without Mutex
+Expected counter: 2000000
+Actual counter: 1085983
+Difference: 914017
+-------------------------
+Trial 10 - mutex
+Method: Mutex Protected
+Expected counter: 2000000
+Actual counter: 2000000
+Difference: 0
+-------------------------
