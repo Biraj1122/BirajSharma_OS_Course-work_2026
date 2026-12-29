@@ -1,0 +1,4 @@
+All eight FIFO rows verified.
+FIFO  7 faults   /   1 hit   /   87.5% fault rate
+LRU  6 faults   /   2 hits   /   75.0% fault rate
+Saved ../Diagrams/Lab_8/01_fifo_lru.png
